@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Shourya Sharan 👋
 
-<!--
-**shouryasharan7-netizen/shouryasharan7-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school developer building at the intersection of **AI/ML, NLP, and full-stack systems**.
 
-Here are some ideas to get you started:
+I don't just call APIs — I train models, build retrieval pipelines, and ship products real people use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 What I'm Deep Into
+- **Natural Language Processing:** RAG systems, embeddings, transformers, semantic search
+- **Machine Learning:** Training models from scratch, fine-tuning, evaluation pipelines
+- **Full-Stack AI Products:** React/Next.js + Python backends + vector databases
+
+## 🚀 Featured Projects
+
+| Project | What It Does | Stack |
+|:---|:---|:---|
+| **[AlumBridge](https://alumbridge-two.vercel.app)** | EdTech platform with dual dashboards and a two-tier AI chatbot (RAG + Gemini) | React, Supabase, Gemini API |
+| **[Project 1 Name]** | [One-line description] | [Stack] |
+| **[Project 2 Name]** | [One-line description] | [Stack] |
+| **[Project 3 Name]** | [One-line description] | [Stack] |
+
+## 📊 GitHub Stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shouryasharan7-netizen&show_icons=true&theme=tokyonight)
+
+## 📫 Reach Me
+- LinkedIn: [your-link]
+- Email: [your-email]
