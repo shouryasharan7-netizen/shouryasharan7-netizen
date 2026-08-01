@@ -22,5 +22,5 @@ I don't just call APIs — I train models, build retrieval pipelines, and ship p
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shouryasharan7-netizen&show_icons=true&theme=tokyonight)
 
 ## 📫 Reach Me
-- LinkedIn: [your-link]
-- Email: [your-email]
+- LinkedIn: @shouryasharan27
+- Email: shouryasharan27@gmail.com
