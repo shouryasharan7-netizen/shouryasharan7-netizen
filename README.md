@@ -14,9 +14,9 @@ I don't just call APIs — I train models, build retrieval pipelines, and ship p
 | Project | What It Does | Stack |
 |:---|:---|:---|
 | **[AlumBridge](https://alumbridge-two.vercel.app)** | EdTech platform with dual dashboards and a two-tier AI chatbot (RAG + Gemini) | React, Supabase, Gemini API |
-| **[Project 1 Name]** | [One-line description] | [Stack] |
-| **[Project 2 Name]** | [One-line description] | [Stack] |
-| **[Project 3 Name]** | [One-line description] | [Stack] |
+| **[TBD]** | [TBD] | [Stack] |
+| **[TBD]** | [TBD] | [Stack] |
+| **[TBD]** | [TBD] | [Stack] |
 
 ## 📊 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shouryasharan7-netizen&show_icons=true&theme=tokyonight)
