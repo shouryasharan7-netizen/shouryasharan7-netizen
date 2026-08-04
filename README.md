@@ -14,9 +14,8 @@ I don't just call APIs — I train models, build retrieval pipelines, and ship p
 | Project | What It Does | Stack |
 |:---|:---|:---|
 | **[AlumBridge](https://alumbridge-two.vercel.app)** | EdTech platform with dual dashboards and a two-tier AI chatbot (RAG + Gemini) | React, Supabase, Gemini API |
-| **[TBD]** | [TBD] | [Stack] |
-| **[TBD]** | [TBD] | [Stack] |
-| **[TBD]** | [TBD] | [Stack] |
+| **[HN Sentiment Stream](https://github.com/shouryasharan7-netizen/hn-sentiment-stream)** | Real-time Hacker News sentiment analysis dashboard with WebSocket streaming | FastAPI, React, VADER NLP, WebSocket | [Live](YOUR_HN_VERCEL_URL) |
+| **[Algorithm Visualizer](https://github.com/shouryasharan7-netizen/algorithm-visualizer)** | Interactive pathfinding, sorting, and neural network visualizations | React, Canvas, Vanilla JS | [Live](YOUR_ALGO_VERCEL_URL) |
 
 ## 📊 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shouryasharan7-netizen&show_icons=true&theme=tokyonight)
