@@ -14,8 +14,8 @@ I don't just call APIs — I train models, build retrieval pipelines, and ship p
 | Project | What It Does | Stack |
 |:---|:---|:---|
 | **[AlumBridge](https://alumbridge-two.vercel.app)** | EdTech platform with dual dashboards and a two-tier AI chatbot (RAG + Gemini) | React, Supabase, Gemini API |
-| **[HN Sentiment Stream](https://github.com/shouryasharan7-netizen/hn-sentiment-stream)** | Real-time Hacker News sentiment analysis dashboard with WebSocket streaming | FastAPI, React, VADER NLP, WebSocket | [Live](YOUR_HN_VERCEL_URL) |
-| **[Algorithm Visualizer](https://github.com/shouryasharan7-netizen/algorithm-visualizer)** | Interactive pathfinding, sorting, and neural network visualizations | React, Canvas, Vanilla JS | [Live](YOUR_ALGO_VERCEL_URL) |
+| **[HN Sentiment Stream](https://github.com/shouryasharan7-netizen/hn-sentiment-stream)** | Real-time Hacker News sentiment analysis dashboard with WebSocket streaming | FastAPI, React, VADER NLP, WebSocket | [Live](https://hn-sentiment-dashboard.vercel.app) |
+| **[Algorithm Visualizer](https://github.com/shouryasharan7-netizen/algorithm-visualizer)** | Interactive pathfinding, sorting, and neural network visualizations | React, Canvas, Vanilla JS | [Live](https://algorithm-visualizer-seven-eosin.vercel.app) |
 
 ## 📊 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shouryasharan7-netizen&show_icons=true&theme=tokyonight)
