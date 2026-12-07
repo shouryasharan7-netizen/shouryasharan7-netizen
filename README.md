@@ -18,11 +18,11 @@ I don't just wrap APIs — I build secure agent infrastructure, retrieval pipeli
 
 | Project | What It Does & Impact | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **MCP Middleware Gateway** | Open-source secure MCP gateway with RBAC, DLP redaction, Redis/SQLite sessions, OpenTelemetry spans & K8s manifests | Python, Redis, OpenTelemetry, K8s | [Repo](REPO_LINK) |
+| **MCP Middleware Gateway** | Open-source secure MCP gateway with RBAC, DLP redaction, Redis/SQLite sessions, OpenTelemetry spans & K8s manifests | Python, Redis, OpenTelemetry, K8s | [Repo](https://github.com/shouryasharan7-netizen/mcpmiddleware) |
 | **SAT Vocab Platform** | Interactive SAT vocabulary learning web app serving **350+ active users** | Next.js, TypeScript, Tailwind | [Live](https://satvocab.xyz) · [Repo](REPO_LINK) |
-| **RAG Document Intelligence** | End-to-end document ingestion, semantic retrieval, and grounded QA pipeline | Python, Vector DB, LLMs | [Repo](https://github.com/shouryasharan7-netizen/RAG-document-intelligence) |
-| **AlumBridge** | Student–alumni mentorship platform with dual dashboards and a two-tier RAG + Gemini assistant | React, Vite, Supabase, Gemini | [Live](https://alumbridge-two.vercel.app) · [Repo](https://github.com/shouryasharan7-netizen/alumbridge) |
-| **HN Sentiment Stream** | Real-time Hacker News sentiment analysis dashboard over WebSocket streams | FastAPI, React, VADER NLP, WebSockets | [Repo](https://github.com/shouryasharan7-netizen/hn-sentiment-dashboard) |
+| **RAG Document Intelligence** | End-to-end document ingestion, semantic retrieval, and grounded QA pipeline | Python, Vector DB, LLMs | [Repo](https://github.com/shouryasharan7-netizen/RAG-document-[...]) |
+| **AlumBridge** | Student–alumni mentorship platform with dual dashboards and a two-tier RAG + Gemini assistant | React, Vite, Supabase, Gemini | [Live](https://alumbridge-two.vercel.app) · [Repo][...] |
+| **HN Sentiment Stream** | Real-time Hacker News sentiment analysis dashboard over WebSocket streams | FastAPI, React, VADER NLP, WebSockets | [Repo](https://github.com/shouryasharan7-netizen/hn-[...]) |
 
 ---
 
