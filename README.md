@@ -26,6 +26,7 @@ I don't just wrap APIs — I build secure agent infrastructure, retrieval pipeli
 | **AlumBridge** | Student–alumni mentorship & university program discovery platform with dual dashboards and a two-tier Supabase + Gemini assistant | React 18 · Vite · Supabase · Gemini | [Live](https://alumbridge-two.vercel.app) · [Repo](https://github.com/shouryasharan7-netizen/alumbridge) |
 
 ### ⚡ More Selected Builds
+* **[Tiny Transformer from Scratch](https://github.com/shouryasharan7-netizen/Tiny-Transformer-from-Scratch)** — Character-level GPT-style Transformer built from scratch in pure PyTorch with causal self-attention and TinyShakespeare training
 * **[HN Sentiment Stream](https://github.com/shouryasharan7-netizen/hn-sentiment-dashboard)** ([Live](https://hn-sentiment-dashboard.vercel.app)) — Real-time Hacker News sentiment dashboard over FastAPI WebSockets & VADER NLP
 * **[Format Fluid](https://github.com/shouryasharan7-netizen/format-fluid)** — Automated long-to-short video repurposing with Whisper captions and OpenCV/FFmpeg 9:16 face-centered reframing
 * **[Hybrid Heritage Guardian](https://github.com/shouryasharan7-netizen/ignicion-app)** ([Live](https://ignicion-app.vercel.app)) — Indian cultural heritage platform with AR masterclasses, IoT museum telemetry, and GI provenance
