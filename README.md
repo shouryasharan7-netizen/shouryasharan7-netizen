@@ -117,7 +117,7 @@ I don't just wrap APIs — I architect **secure AI infrastructure**, **grounded 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=shouryasharan7-netizen&background=0F172A&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak Stats" />
+<img src="https://streak-stats.demolab.com?user=shouryasharan7-netizen&background=0F172A&border=1E293B&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&disable_animations=true" alt="GitHub Streak Stats" />
 
 <br/><br/>
 
