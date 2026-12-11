@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F172A,100:0284C7&height=190&section=header&text=Shourya%20Sharan&fontSize=44&fontColor=F8FAFC&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20Security%20Systems%20%E2%80%A2%20Full-Stack%20Engineering&descAlignY=58&descSize=16&animation=fadeIn" alt="Shourya Sharan Header" />
 
 <a href="https://www.shouryasharan.xyz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=42&lines=Building+secure+MCP+gateways%2C+RAG+pipelines+%26+real+products;Software+Engineering+Lead+%40+Zo+Initiative;Technical+Lead+(Executive+Board)+%40+Math+Lab;Sole-Author+AI+Cybersecurity+Researcher+%E2%80%A2+Nagpur%2C+India" alt="Animated Role Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=40&lines=Building+secure+MCP+gateways%2C+RAG+pipelines+%26+real+products;Software+Engineering+Lead+%40+Zo+Initiative;Technical+Lead+(Executive+Board)+%40+Math+Lab;Sole-Author+AI+Cybersecurity+Researcher+%E2%80%A2+Nagpur%2C+India" alt="Animated Role Subtitle" />
 </a>
 
 <br/>
@@ -63,27 +63,31 @@ I don't just wrap APIs — I architect **secure AI infrastructure**, **grounded 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,postgres,sqlite&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,postgres,sqlite&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,postgres,sqlite&theme=dark" alt="Languages & Databases" />
-</picture>
+  <img src="https://skillicons.dev/icons?i=py" height="44" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=ts" height="44" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js" height="44" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html" height="44" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" height="44" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="44" alt="SQL / PostgreSQL" title="SQL / PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="44" alt="SQLite" title="SQLite" />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="44" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=react" height="44" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="44" alt="FastAPI" title="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="44" alt="Tailwind CSS" title="Tailwind CSS" />
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,fastapi,tailwind,supabase,redis,tensorflow,sklearn,pytorch&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,fastapi,tailwind,supabase,redis,tensorflow,sklearn,pytorch&theme=light" />
-  <img src="https://skillicons.dev/icons?i=nextjs,react,fastapi,tailwind,supabase,redis,tensorflow,sklearn,pytorch&theme=dark" alt="Frameworks, Data & AI/ML" />
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,githubactions,docker,kubernetes,vercel,vscode&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,githubactions,docker,kubernetes,vercel,vscode&theme=light" />
-  <img src="https://skillicons.dev/icons?i=git,githubactions,docker,kubernetes,vercel,vscode&theme=dark" alt="Infrastructure & Tooling" />
-</picture>
+  <img src="https://skillicons.dev/icons?i=supabase" height="44" alt="Supabase" title="Supabase" />
+  <img src="https://skillicons.dev/icons?i=redis" height="44" alt="Redis" title="Redis" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" height="44" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://skillicons.dev/icons?i=sklearn" height="44" alt="Scikit-Learn" title="Scikit-Learn" />
+  <img src="https://skillicons.dev/icons?i=pytorch" height="44" alt="PyTorch" title="PyTorch" />
+  <img src="https://skillicons.dev/icons?i=git" height="44" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="44" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=docker" height="44" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" height="44" alt="Kubernetes" title="Kubernetes" />
+  <img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Vercel" title="Vercel" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="44" alt="VS Code" title="VS Code" />
 
 </div>
 
