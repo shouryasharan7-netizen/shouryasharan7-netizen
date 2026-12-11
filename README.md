@@ -3,7 +3,7 @@
 **AI/ML, Security & Full-Stack Systems Builder**  
 I don't just wrap APIs — I build secure agent infrastructure, retrieval pipelines, and full-stack products that real people use.
 
-🌐 [Portfolio](https://www.shouryasharan.xyz) · 💼 [LinkedIn](https://linkedin.com/in/shouryasharan27) · 📫 [shouryasharan27@gmail.com](mailto:shouryasharan27@gmail.com)
+🌐 [Portfolio](https://www.shouryasharan.xyz) · 💼 [LinkedIn](https://linkedin.com/in/shouryasharan27) · 📫 [shouryasharan7@gmail.com](mailto:shouryasharan7@gmail.com)
 
 ---
 
